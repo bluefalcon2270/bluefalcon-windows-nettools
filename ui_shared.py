@@ -4,8 +4,8 @@ import tkinter as tk
 from tkinter import ttk
 import customtkinter as ctk
 
-APP_VERSION = "2.8"
-TOOL_NAME = f"BlueFalcon Network Toolkit v{APP_VERSION}"
+APP_VERSION = "2.9"
+TOOL_NAME = f"BlueFalcon Windows NetTools v{APP_VERSION}"
 
 # ==========================================
 # MATERIAL DESIGN 3 DARK THEME PALETTE

@@ -1,6 +1,11 @@
 # Changelog
 
-All notable changes to the BlueFalcon Network Toolkit project will be documented in this file.
+All notable changes to the BlueFalcon Windows NetTools project will be documented in this file.
+
+## [v2.9] - 2026-12-15
+### Changed
+- Renamed project from **BlueFalcon Network Toolkit** to **BlueFalcon Windows NetTools** (`bluefalcon-windows-nettools`) to standardize the BlueFalcon Windows suite naming.
+- Updated UI branding, About GitHub link, README badge, build script, and PyInstaller `.spec` file.
 
 ## [v2.8] - 2026-12-01
 ### Fixed

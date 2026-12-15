@@ -80,7 +80,7 @@ class ViewBuilder:
         card.place(relx=0.5, rely=0.5, anchor="center")
         
         ctk.CTkLabel(card, text="🦅", font=("Segoe UI Emoji", 64)).pack(pady=(50, 15))
-        ctk.CTkLabel(card, text="BlueFalcon Network Toolkit", text_color=MD_TEXT, font=("Segoe UI", 28, "bold")).pack(pady=0)
+        ctk.CTkLabel(card, text="BlueFalcon Windows NetTools", text_color=MD_TEXT, font=("Segoe UI", 28, "bold")).pack(pady=0)
         ctk.CTkLabel(card, text=f"Version {APP_VERSION}", text_color=MD_PRIMARY, font=("Segoe UI", 16, "bold")).pack(pady=5)
         ctk.CTkLabel(card, text="A high-performance async diagnostic utility.", text_color=MD_TEXT_MUTED, font=("Segoe UI", 15)).pack(pady=(15, 5))
         ctk.CTkLabel(card, text="Developed with love by BlueFalcon", text_color=MD_TEXT_MUTED, font=("Segoe UI", 14, "italic")).pack(pady=(5, 40))
@@ -88,7 +88,7 @@ class ViewBuilder:
         links = ctk.CTkFrame(card, fg_color="transparent")
         links.pack(pady=10)
         
-        btn_gh = ctk.CTkButton(links, text="GitHub", font=("Segoe UI", 15, "bold"), height=48, width=120, fg_color="#282A2C", hover_color="#383A3C", text_color=MD_TEXT, corner_radius=24, command=lambda: webbrowser.open_new_tab("https://github.com/bluefalcon2270/bluefalcon-network-toolkit"))
+        btn_gh = ctk.CTkButton(links, text="GitHub", font=("Segoe UI", 15, "bold"), height=48, width=120, fg_color="#282A2C", hover_color="#383A3C", text_color=MD_TEXT, corner_radius=24, command=lambda: webbrowser.open_new_tab("https://github.com/bluefalcon2270/bluefalcon-windows-nettools"))
         btn_gh.pack(side="left", padx=10)
         
         btn_email = ctk.CTkButton(links, text="BlueFalcon2270@gmail.com", font=("Segoe UI", 15, "bold"), height=48, fg_color=MD_BG, hover_color="#282A2C", text_color=MD_TEXT, corner_radius=24)
