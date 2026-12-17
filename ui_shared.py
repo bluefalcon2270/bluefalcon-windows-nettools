@@ -4,7 +4,7 @@ import tkinter as tk
 from tkinter import ttk
 import customtkinter as ctk
 
-APP_VERSION = "2.9"
+APP_VERSION = "2.10"
 TOOL_NAME = f"BlueFalcon Windows NetTools v{APP_VERSION}"
 
 # ==========================================

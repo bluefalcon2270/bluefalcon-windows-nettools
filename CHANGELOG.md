@@ -2,6 +2,12 @@
 
 All notable changes to the BlueFalcon Windows NetTools project will be documented in this file.
 
+## [v2.10] - 2026-12-17
+### Added
+- Added **Part of BlueFalcon Windows Suite** README badge linking to `bluefalcon-windows-suite`.
+### Changed
+- Bumped version to `v2.10` across `ui_shared.py`, `build.bat`, PyInstaller `.spec`, and README badge.
+
 ## [v2.9] - 2026-12-15
 ### Changed
 - Renamed project from **BlueFalcon Network Toolkit** to **BlueFalcon Windows NetTools** (`bluefalcon-windows-nettools`) to standardize the BlueFalcon Windows suite naming.

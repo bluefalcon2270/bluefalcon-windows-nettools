@@ -1,7 +1,7 @@
 @echo off
 color 0B
 echo ==========================================
-echo   Building BlueFalcon Windows NetTools v2.9
+echo   Building BlueFalcon Windows NetTools v2.10
 echo ==========================================
 echo.
 
@@ -9,7 +9,7 @@ echo Cleaning old builds...
 if exist "build" rmdir /s /q "build"
 
 echo Compiling executable...
-pyinstaller --clean "BlueFalcon Windows NetTools v2.9.spec"
+pyinstaller --clean "BlueFalcon Windows NetTools v2.10.spec"
 
 echo.
 echo ==========================================

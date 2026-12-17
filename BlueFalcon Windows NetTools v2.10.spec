@@ -22,7 +22,7 @@ exe = EXE(
     a.binaries,
     a.datas,
     [],
-    name='BlueFalcon_Windows_NetTools_v2.9',
+    name='BlueFalcon_Windows_NetTools_v2.10',
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,
